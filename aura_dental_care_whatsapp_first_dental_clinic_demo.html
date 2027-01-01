@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Dental Care — Modern, Pain-Free Dental Clinic in Maharashtra</title>
+  <meta name="description" content="Modern, pain-free dental care in Maharashtra with 100% transparent treatment charges in English, Marathi & Hindi. Book your appointment directly on WhatsApp." />
+
+  <!-- Local Business / Dentist Structured Data (JSON-LD) for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dentist",
+    "name": "Aura Dental Care",
+    "description": "Modern, pain-free dental clinic in Maharashtra offering transparent 3-language rate cards, Class-B autoclave sterilization, and instant WhatsApp appointment booking.",
+    "telephone": "+91-9876543210",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Shop 12 & 14, Ground Floor, Harmony Arcade, Opposite Central Park, Boisar / Mumbai",
+      "addressLocality": "Boisar",
+      "addressRegion": "Maharashtra",
+      "postalCode": "401501",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "13:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "16:00",
+        "closes": "20:30"
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Noto Sans Devanagari (for crisp Marathi & Hindi) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Palette & Typography -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF9F6',
+            sand: '#F3EFEA',
+            sageLight: '#E9F2F0',
+            tealPrimary: '#1E5B53',
+            tealDark: '#14423C',
+            charcoal: '#1F2937',
+            waGreen: '#25D366',
+            waDark: '#128C7E',
+            waBubble: '#DCF8C6',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', '"Noto Sans Devanagari"', 'sans-serif'],
+            body: ['"Inter"', '"Noto Sans Devanagari"', 'sans-serif'],
+            devanagari: ['"Noto Sans Devanagari"', '"Inter"', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 12px 32px -12px rgba(30, 91, 83, 0.12)',
+            card: '0 4px 20px -4px rgba(31, 41, 55, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+      background-color: #FAF9F6;
+      color: #1F2937;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+    }
+    /* Subtle WhatsApp chat wallpaper pattern */
+    .wa-pattern {
+      background-color: #ECE5DD;
+      background-image: radial-gradient(rgba(30, 91, 83, 0.08) 1px, transparent 1px);
+      background-size: 16px 16px;
+    }
+    /* Smooth carousel track transition */
+    .carousel-track {
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    /* Hide scrollbar for horizontal filter pills on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+
+<body class="bg-cream text-charcoal pb-20 md:pb-0 selection:bg-sageLight selection:text-tealPrimary">
+
+  <!-- ==================== 1. STICKY TOP NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-md border-b border-tealPrimary/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-3">
+        <!-- Logo + Maharashtra Clinic Reg. No. Badge -->
+        <a href="#" class="flex items-center gap-2.5 group shrink-0" aria-label="Aura Dental Care Home">
+          <div class="w-10 h-10 rounded-xl bg-tealPrimary flex items-center justify-center shadow-sm group-hover:bg-tealDark transition-colors">
+            <svg class="w-6 h-6 text-cream" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 3C4.5 3 3 5.2 3 8c0 2.6 1.2 4.5 1.8 6.8.5 2 1 5.2 2.4 5.2 1.1 0 1.6-1.8 2.2-3.4.4-1.1 1-1.6 1.6-1.6s1.2.5 1.6 1.6c.6 1.6 1.1 3.4 2.2 3.4 1.4 0 1.9-3.2 2.4-5.2.6-2.3 1.8-4.2 1.8-6.8 0-2.8-1.5-5-4-5-1.5 0-2.5.7-3.5 1.3C10.5 3.7 9.5 3 7 3z"/>
+              <path d="M18.5 2.5v3M17 4h3" stroke="#E9F2F0" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-heading font-bold text-base sm:text-lg leading-tight text-tealPrimary tracking-tight">Aura Dental Care</span>
+            <span class="inline-flex items-center gap-1 text-[10px] sm:text-[11px] font-semibold text-tealPrimary/80 bg-sageLight px-2 py-0.5 rounded-md mt-0.5">
+              Reg. No: MH/DEN/2026/XXXX
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-charcoal/85">
+          <a href="#clinic-tour" class="hover:text-tealPrimary transition-colors">Clinic Tour</a>
+          <a href="#rate-card" class="hover:text-tealPrimary transition-colors">Treatments &amp; Rates (3 Languages)</a>
+          <a href="#doctors" class="hover:text-tealPrimary transition-colors">Our Doctors</a>
+          <a href="#book-whatsapp" class="hover:text-tealPrimary transition-colors">Book on WhatsApp</a>
+        </nav>
+
+        <!-- Header Right CTA & Mobile Menu Toggle -->
+        <div class="flex items-center gap-2.5">
+          <a href="#book-whatsapp"
+             class="hidden sm:inline-flex items-center gap-2 bg-waGreen hover:bg-waDark text-charcoal hover:text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all duration-200">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Book on WhatsApp</span>
+          </a>
+
+          <button id="mobileMenuBtn"
+                  type="button"
+                  aria-label="Toggle Menu"
+                  class="lg:hidden p-2.5 rounded-xl bg-sand text-tealPrimary hover:bg-sageLight transition-colors">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-cream border-b border-tealPrimary/10 px-4 pt-2 pb-5 space-y-1 shadow-lg">
+      <a href="#clinic-tour" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sageLight hover:text-tealPrimary">Clinic Tour</a>
+      <a href="#rate-card" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sageLight hover:text-tealPrimary">Treatments &amp; Rates (EN / मराठी / हिंदी)</a>
+      <a href="#doctors" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sageLight hover:text-tealPrimary">Our Doctors</a>
+      <a href="#location" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-sageLight hover:text-tealPrimary">Location &amp; Hours</a>
+      <div class="pt-2">
+        <a href="#book-whatsapp" class="mobile-nav-link flex items-center justify-center gap-2 w-full bg-waGreen text-charcoal font-bold text-sm px-4 py-3 rounded-xl shadow-sm">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Book Appointment on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="relative overflow-hidden pt-10 pb-14 sm:pt-14 sm:pb-20">
+      <!-- Subtle Ambient Glow -->
+      <div class="pointer-events-none absolute -top-24 right-0 w-96 h-96 rounded-full bg-sageLight blur-3xl opacity-70"></div>
+      <div class="pointer-events-none absolute bottom-0 -left-24 w-80 h-80 rounded-full bg-sand blur-3xl opacity-80"></div>
+
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Copy -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Location & Timings Pills -->
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sageLight border border-tealPrimary/15 text-tealPrimary text-xs sm:text-sm font-semibold">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                <span>Boisar / Mumbai, Maharashtra</span>
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-sand border border-charcoal/10 text-charcoal/80 text-xs sm:text-sm font-medium">
+                <span class="w-2 h-2 rounded-full bg-waGreen animate-pulse"></span>
+                <span>Mon–Sat: 10 AM – 1 PM &amp; 4 PM – 8:30 PM</span>
+              </span>
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="font-heading text-4xl sm:text-5xl lg:text-[3.3rem] font-extrabold text-charcoal leading-[1.12] tracking-tight">
+              Modern, Pain-Free Dental Care in <span class="text-tealPrimary">[Your City], Maharashtra</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg text-charcoal/75 leading-relaxed max-w-xl">
+              Gentle, ethical dentistry for families and seniors with 100% transparent treatment charges displayed in English, Marathi, and Hindi. Book your visit directly on WhatsApp—no online payment required.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <a href="#book-whatsapp"
+                 class="inline-flex items-center justify-center gap-2.5 bg-waGreen hover:bg-waDark text-charcoal hover:text-white font-bold px-6 py-4 rounded-xl shadow-md shadow-waGreen/20 transition-all duration-200 hover:-translate-y-0.5 text-base">
+                <i data-lucide="message-circle" class="w-5 h-5"></i>
+                <span>Book on WhatsApp</span>
+              </a>
+
+              <a href="#rate-card"
+                 class="inline-flex items-center justify-center gap-2 bg-white hover:bg-sand text-tealPrimary font-semibold px-6 py-4 rounded-xl border border-tealPrimary/20 shadow-sm transition-all duration-200 text-sm sm:text-base">
+                <i data-lucide="indian-rupee" class="w-4 h-4"></i>
+                <span>View Treatment Charges (EN / मराठी / हिंदी)</span>
+              </a>
+            </div>
+
+            <!-- Quick Trust Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-5 border-t border-charcoal/10">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-sageLight flex items-center justify-center text-tealPrimary shrink-0">
+                  <i data-lucide="file-spreadsheet" class="w-4 h-4"></i>
+                </div>
+                <span class="text-xs sm:text-sm font-semibold text-charcoal/90 leading-tight">100% Transparent Rate Card (3 Languages)</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-sageLight flex items-center justify-center text-tealPrimary shrink-0">
+                  <i data-lucide="shield-check" class="w-4 h-4"></i>
+                </div>
+                <span class="text-xs sm:text-sm font-semibold text-charcoal/90 leading-tight">Class-B Autoclave Sterilization</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-sageLight flex items-center justify-center text-tealPrimary shrink-0">
+                  <i data-lucide="wallet" class="w-4 h-4"></i>
+                </div>
+                <span class="text-xs sm:text-sm font-semibold text-charcoal/90 leading-tight">Zero Online Payment Required</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Hero Image Card -->
+          <div class="lg:col-span-5">
+            <div class="relative bg-white rounded-3xl p-3 sm:p-4 shadow-soft border border-tealPrimary/10">
+              <div class="relative rounded-2xl overflow-hidden aspect-[4/3] sm:aspect-[4/4] bg-sand">
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1000&q=80"
+                     alt="Modern, clean dental operatory at Aura Dental Care"
+                     class="w-full h-full object-cover"
+                     onerror="this.onerror=null; this.src='https://placehold.co/800x800/E9F2F0/1E5B53?text=Aura+Dental+Care+Clinic';" />
+                <div class="absolute inset-0 bg-gradient-to-t from-tealDark/75 via-transparent to-transparent"></div>
+
+                <!-- Floating Google Rating Badge -->
+                <div class="absolute top-3.5 right-3.5 bg-white/95 backdrop-blur-sm px-3 py-1.5 rounded-full shadow-md flex items-center gap-1.5 text-xs font-bold text-charcoal">
+                  <span class="text-amber-500">★</span>
+                  <span>4.9</span>
+                  <span class="text-charcoal/60 font-medium">(240+ Reviews)</span>
+                </div>
+
+                <!-- Bottom Overlay Caption -->
+                <div class="absolute bottom-3.5 inset-x-3.5 bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl p-3.5 text-white">
+                  <p class="text-[11px] uppercase tracking-wider text-sageLight font-semibold">Calm &amp; Hygienic Environment</p>
+                  <p class="font-heading font-bold text-sm sm:text-base mt-0.5">Designed for Anxious &amp; First-Time Patients</p>
+                </div>
+              </div>
+
+              <!-- Quick Call Strip -->
+              <div class="mt-3 px-2 flex items-center justify-between text-xs sm:text-sm">
+                <span class="text-charcoal/70 flex items-center gap-1.5">
+                  <i data-lucide="phone-call" class="w-4 h-4 text-tealPrimary"></i>
+                  Urgent toothache or walk-in?
+                </span>
+                <a href="tel:+919876543210" class="font-bold text-tealPrimary hover:underline">+91 98765 43210</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. CLINIC & FACILITIES PHOTO CAROUSEL ==================== -->
+    <section id="clinic-tour" class="py-16 sm:py-20 bg-sand/70 border-y border-tealPrimary/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-10">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-tealPrimary bg-white px-3.5 py-1.5 rounded-full mb-3 shadow-sm">Clinic Tour</span>
+            <h2 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">Inside Our Clinic &amp; Facilities</h2>
+            <p class="mt-2 text-sm sm:text-base text-charcoal/70 max-w-xl">
+              Step inside our bright, calm, and hospital-grade sterilized dental spaces before your visit.
+            </p>
+          </div>
+          <!-- Desktop Carousel Prev/Next Controls -->
+          <div class="hidden sm:flex items-center gap-2.5">
+            <button id="carouselPrevDesktop" type="button" aria-label="Previous slide"
+                    class="w-11 h-11 rounded-xl bg-white border border-tealPrimary/15 text-tealPrimary hover:bg-tealPrimary hover:text-white flex items-center justify-center shadow-sm transition-colors">
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+            <button id="carouselNextDesktop" type="button" aria-label="Next slide"
+                    class="w-11 h-11 rounded-xl bg-white border border-tealPrimary/15 text-tealPrimary hover:bg-tealPrimary hover:text-white flex items-center justify-center shadow-sm transition-colors">
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Interactive Carousel Container -->
+        <div id="clinicCarousel"
+             tabindex="0"
+             aria-label="Clinic Facilities Photo Carousel"
+             class="relative rounded-3xl overflow-hidden bg-white shadow-soft border border-tealPrimary/10 focus:outline-none focus:ring-2 focus:ring-tealPrimary/40">
+
+          <!-- Slides Track -->
+          <div id="carouselTrack" class="carousel-track flex">
+            <!-- Slide 1 -->
+            <div class="w-full shrink-0 relative aspect-[16/10] sm:aspect-[16/8] bg-sand">
+              <img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?auto=format&fit=crop&w=1400&q=80"
+                   alt="Modern Dental Operatory & Ergonomic Chair"
+                   class="w-full h-full object-cover"
+                   onerror="this.onerror=null; this.src='https://placehold.co/1200x600/1E5B53/FAF9F6?text=Modern+Dental+Operatory+%26+Ergonomic+Chair';" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8 text-white">
+                <span class="inline-block bg-tealPrimary/90 backdrop-blur-sm text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">01 / 05 • Operatory</span>
+                <h3 class="font-heading text-xl sm:text-2xl font-bold">Modern Dental Operatory &amp; Ergonomic Chair</h3>
+                <p class="text-xs sm:text-sm text-white/85 mt-1 max-w-xl">Memory-foam ergonomic dental chairs with overhead LED illumination for relaxed, pain-free treatments.</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="w-full shrink-0 relative aspect-[16/10] sm:aspect-[16/8] bg-sand">
+              <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=1400&q=80"
+                   alt="Digital RVG X-Ray & Intraoral Scanner Suite"
+                   class="w-full h-full object-cover"
+                   onerror="this.onerror=null; this.src='https://placehold.co/1200x600/1E5B53/FAF9F6?text=Digital+RVG+X-Ray+%26+Intraoral+Scanner+Suite';" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8 text-white">
+                <span class="inline-block bg-tealPrimary/90 backdrop-blur-sm text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">02 / 05 • Diagnostics</span>
+                <h3 class="font-heading text-xl sm:text-2xl font-bold">Digital RVG X-Ray &amp; Intraoral Scanner Suite</h3>
+                <p class="text-xs sm:text-sm text-white/85 mt-1 max-w-xl">Ultra-low radiation digital X-rays with instant chairside screens so you can see and understand your diagnosis.</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="w-full shrink-0 relative aspect-[16/10] sm:aspect-[16/8] bg-sand">
+              <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1400&q=80"
+                   alt="Class-B Autoclave Sterilization Zone"
+                   class="w-full h-full object-cover"
+                   onerror="this.onerror=null; this.src='https://placehold.co/1200x600/1E5B53/FAF9F6?text=Class-B+Autoclave+Sterilization+Zone';" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8 text-white">
+                <span class="inline-block bg-tealPrimary/90 backdrop-blur-sm text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">03 / 05 • Hygiene</span>
+                <h3 class="font-heading text-xl sm:text-2xl font-bold">Class-B Autoclave Sterilization Zone (7-Step Hygiene Protocol)</h3>
+                <p class="text-xs sm:text-sm text-white/85 mt-1 max-w-xl">Every instrument is ultrasonically cleaned, vacuum-autoclaved, and sealed in sterile pouches opened fresh for each patient.</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="w-full shrink-0 relative aspect-[16/10] sm:aspect-[16/8] bg-sand">
+              <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1400&q=80"
+                   alt="Calm & Comfortable Patient Waiting Lounge"
+                   class="w-full h-full object-cover"
+                   onerror="this.onerror=null; this.src='https://placehold.co/1200x600/1E5B53/FAF9F6?text=Calm+%26+Comfortable+Patient+Waiting+Lounge';" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8 text-white">
+                <span class="inline-block bg-tealPrimary/90 backdrop-blur-sm text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">04 / 05 • Reception</span>
+                <h3 class="font-heading text-xl sm:text-2xl font-bold">Calm &amp; Comfortable Patient Waiting Lounge</h3>
+                <p class="text-xs sm:text-sm text-white/85 mt-1 max-w-xl">Air-conditioned, spa-inspired reception with minimal wait times and transparent printed rate cards on display.</p>
+              </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="w-full shrink-0 relative aspect-[16/10] sm:aspect-[16/8] bg-sand">
+              <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1400&q=80"
+                   alt="Dedicated Pediatric & Family Consultation Room"
+                   class="w-full h-full object-cover"
+                   onerror="this.onerror=null; this.src='https://placehold.co/1200x600/1E5B53/FAF9F6?text=Dedicated+Pediatric+%26+Family+Consultation+Room';" />
+              <div class="absolute inset-0 bg-gradient-to-t from-charcoal/80 via-charcoal/20 to-transparent"></div>
+              <div class="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8 sm:right-8 text-white">
+                <span class="inline-block bg-tealPrimary/90 backdrop-blur-sm text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-2">05 / 05 • Family Care</span>
+                <h3 class="font-heading text-xl sm:text-2xl font-bold">Dedicated Pediatric &amp; Family Consultation Room</h3>
+                <p class="text-xs sm:text-sm text-white/85 mt-1 max-w-xl">A welcoming, fear-free space where children and seniors receive unhurried consultations and gentle care.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Overlay Prev/Next Buttons -->
+          <button id="carouselPrevMobile" type="button" aria-label="Previous slide"
+                  class="sm:hidden absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow-md">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <button id="carouselNextMobile" type="button" aria-label="Next slide"
+                  class="sm:hidden absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-white/85 text-charcoal flex items-center justify-center shadow-md">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+
+          <!-- Pagination Dots -->
+          <div id="carouselDots" class="flex items-center justify-center gap-2 py-3.5 bg-white border-t border-tealPrimary/10">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Compact 4-Item Facility Highlight Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 mt-6">
+          <div class="bg-white rounded-2xl p-4 border border-tealPrimary/10 shadow-card flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sageLight text-tealPrimary flex items-center justify-center shrink-0">
+              <i data-lucide="scan-line" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-charcoal">Digital X-Ray</p>
+              <p class="text-xs text-charcoal/65">Low-radiation RVG</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-tealPrimary/10 shadow-card flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sageLight text-tealPrimary flex items-center justify-center shrink-0">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-charcoal">Ultrasonic Scaling</p>
+              <p class="text-xs text-charcoal/65">Gentle plaque removal</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-tealPrimary/10 shadow-card flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sageLight text-tealPrimary flex items-center justify-center shrink-0">
+              <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-charcoal">Painless Rotary RCT</p>
+              <p class="text-xs text-charcoal/65">Single-sitting comfort</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 border border-tealPrimary/10 shadow-card flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-sageLight text-tealPrimary flex items-center justify-center shrink-0">
+              <i data-lucide="accessibility" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <p class="font-heading font-bold text-sm text-charcoal">Wheelchair Accessible</p>
+              <p class="text-xs text-charcoal/65">Ground floor entry</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. OFFICIAL TREATMENT & CHARGES DIRECTORY (3 LANGUAGES) ==================== -->
+    <section id="rate-card" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header & Maharashtra Compliance Badge -->
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-sageLight border border-tealPrimary/20 text-tealPrimary text-xs font-bold mb-4">
+            <i data-lucide="badge-check" class="w-4 h-4"></i>
+            <span>Transparent Rate Card • Maharashtra Clinical Establishments Standard • Last Updated: Dec 2026</span>
+          </div>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">
+            Official Services &amp; Charges Directory
+          </h2>
+          <p class="mt-2.5 text-sm sm:text-base text-charcoal/70 font-devanagari">
+            उपचार आणि दरपत्रक (मराठी) • उपचार और शुल्क सूची (हिंदी) • Transparent Treatment Fees (English)
+          </p>
+        </div>
+
+        <!-- Controls Panel: Language Tabs + Search + Category Pills -->
+        <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-soft border border-tealPrimary/15 mb-6 space-y-5">
+          <!-- Language Switcher Tabs -->
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+            <div class="flex flex-wrap gap-2" role="tablist" aria-label="Rate Card Language">
+              <button type="button" data-lang="en" class="lang-tab px-4 py-2.5 rounded-xl text-sm font-semibold transition-all bg-tealPrimary text-white shadow-sm">
+                English
+              </button>
+              <button type="button" data-lang="mr" class="lang-tab px-4 py-2.5 rounded-xl text-sm font-semibold font-devanagari transition-all bg-sand text-charcoal hover:bg-sageLight">
+                मराठी (Marathi)
+              </button>
+              <button type="button" data-lang="hi" class="lang-tab px-4 py-2.5 rounded-xl text-sm font-semibold font-devanagari transition-all bg-sand text-charcoal hover:bg-sageLight">
+                हिंदी (Hindi)
+              </button>
+              <button type="button" data-lang="all" class="lang-tab px-4 py-2.5 rounded-xl text-sm font-semibold font-devanagari transition-all bg-sand text-charcoal hover:bg-sageLight">
+                All 3 Languages (त्रैभाषिक)
+              </button>
+            </div>
+
+            <!-- Live Search Input -->
+            <div class="relative w-full md:w-72">
+              <i data-lucide="search" class="w-4 h-4 text-charcoal/45 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+              <input id="serviceSearch"
+                     type="text"
+                     placeholder="Search in English / मराठी / हिंदी..."
+                     class="w-full pl-10 pr-4 py-2.5 rounded-xl border border-charcoal/15 bg-cream/70 focus:bg-white focus:outline-none focus:ring-2 focus:ring-tealPrimary/30 focus:border-tealPrimary text-sm font-devanagari" />
+            </div>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pt-1 border-t border-charcoal/10">
+            <button type="button" data-category="All" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-tealPrimary/10 text-tealPrimary border border-tealPrimary/25">
+              All Services (12)
+            </button>
+            <button type="button" data-category="Consultation & X-Ray" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal/75 border border-charcoal/10 hover:bg-sand">
+              Consultation &amp; X-Ray
+            </button>
+            <button type="button" data-category="General & Preventive" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal/75 border border-charcoal/10 hover:bg-sand">
+              General &amp; Preventive
+            </button>
+            <button type="button" data-category="Root Canal & Crowns" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal/75 border border-charcoal/10 hover:bg-sand">
+              Root Canal &amp; Crowns
+            </button>
+            <button type="button" data-category="Braces & Implants" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium bg-cream text-charcoal/75 border border-charcoal/10 hover:bg-sand">
+              Braces &amp; Implants
+            </button>
+          </div>
+        </div>
+
+        <!-- Services Table / Cards Container -->
+        <div class="bg-white rounded-3xl shadow-soft border border-tealPrimary/15 overflow-hidden">
+          <!-- Desktop Table Header -->
+          <div class="hidden md:grid grid-cols-12 gap-4 px-6 py-4 bg-sageLight/70 border-b border-tealPrimary/15 text-xs font-bold uppercase tracking-wider text-tealPrimary">
+            <div class="col-span-5" id="colServiceHeader">Treatment / Service Name</div>
+            <div class="col-span-3" id="colCategoryHeader">Category</div>
+            <div class="col-span-2 text-right" id="colFeeHeader">Standard Fee (₹)</div>
+            <div class="col-span-2 text-right">WhatsApp</div>
+          </div>
+
+          <!-- Dynamic Rows Injected Here -->
+          <div id="servicesList" class="divide-y divide-charcoal/10">
+            <!-- Populated by JavaScript -->
+          </div>
+
+          <!-- Empty State -->
+          <div id="servicesEmpty" class="hidden py-12 px-6 text-center">
+            <p class="font-heading font-bold text-charcoal">No matching treatments found.</p>
+            <p class="text-sm text-charcoal/65 mt-1">Try clearing your search or selecting "All Services".</p>
+          </div>
+
+          <!-- Compliance Footer Note -->
+          <div class="bg-sand/80 px-6 py-4 border-t border-tealPrimary/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-charcoal/80">
+            <div class="flex items-start sm:items-center gap-2 font-medium">
+              <i data-lucide="info" class="w-4 h-4 text-tealPrimary shrink-0 mt-0.5 sm:mt-0"></i>
+              <span>Itemized bill provided for all treatments. Written cost estimate shared before starting any procedure.</span>
+            </div>
+            <span class="text-xs font-semibold text-tealPrimary shrink-0">All fees in INR (₹)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. MEET OUR DOCTORS SECTION ==================== -->
+    <section id="doctors" class="py-16 sm:py-24 bg-white border-y border-tealPrimary/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 sm:mb-14">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-tealPrimary bg-sageLight px-3.5 py-1.5 rounded-full mb-3">Our Specialists</span>
+          <h2 class="font-heading text-3xl sm:text-4xl font-bold text-charcoal tracking-tight">Meet Our Experienced Doctors</h2>
+          <p class="mt-2.5 text-sm sm:text-base text-charcoal/70">
+            Registered specialists with the Maharashtra State Dental Council (MSDC), committed to ethical, gentle, and transparent dental care.
+          </p>
+        </div>
+
+        <!-- 3-Column Responsive Doctor Grid -->
+        <div class="grid md:grid-cols-3 gap-6 lg:gap-8">
+          <!-- Doctor 1 -->
+          <article class="bg-cream rounded-3xl overflow-hidden border border-tealPrimary/10 shadow-card hover:shadow-soft transition-all duration-200 flex flex-col">
+            <div class="aspect-[4/4] bg-sand overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80"
+                   alt="Dr. Priya Deshmukh — Endodontist"
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.onerror=null; this.src='https://placehold.co/600x600/E9F2F0/1E5B53?text=Dr.+Priya+Deshmukh';" />
+              <span class="absolute bottom-3 left-3 bg-white/95 backdrop-blur-sm text-tealPrimary text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                11+ Years Experience
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-heading text-xl font-bold text-charcoal">Dr. Priya Deshmukh</h3>
+                <p class="text-xs font-bold text-tealPrimary mt-1">BDS, MDS (Endodontics &amp; Conservative Dentistry)</p>
+                <p class="text-[11px] font-semibold text-charcoal/60 mt-1.5 flex items-center gap-1">
+                  <i data-lucide="badge-check" class="w-3.5 h-3.5 text-tealPrimary"></i>
+                  MSDC Reg. No: A-28419
+                </p>
+                <p class="mt-3 text-sm text-charcoal/75 leading-relaxed">
+                  Specializes in painless single-sitting root canals, tooth-colored fillings, and cosmetic smile restorations.
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-charcoal/10">
+                <a href="https://wa.me/919876543210?text=Hi%20Aura%20Dental%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Priya%20Deshmukh."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-2 bg-waGreen/20 hover:bg-waGreen text-tealDark hover:text-charcoal font-bold text-sm px-4 py-3 rounded-xl transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Book with Dr. Deshmukh</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Doctor 2 -->
+          <article class="bg-cream rounded-3xl overflow-hidden border border-tealPrimary/10 shadow-card hover:shadow-soft transition-all duration-200 flex flex-col">
+            <div class="aspect-[4/4] bg-sand overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=800&q=80"
+                   alt="Dr. Rohan Kulkarni — Oral Surgeon & Implantologist"
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.onerror=null; this.src='https://placehold.co/600x600/E9F2F0/1E5B53?text=Dr.+Rohan+Kulkarni';" />
+              <span class="absolute bottom-3 left-3 bg-white/95 backdrop-blur-sm text-tealPrimary text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                9+ Years Experience
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-heading text-xl font-bold text-charcoal">Dr. Rohan Kulkarni</h3>
+                <p class="text-xs font-bold text-tealPrimary mt-1">BDS, MDS (Oral &amp; Maxillofacial Surgery &amp; Implantology)</p>
+                <p class="text-[11px] font-semibold text-charcoal/60 mt-1.5 flex items-center gap-1">
+                  <i data-lucide="badge-check" class="w-3.5 h-3.5 text-tealPrimary"></i>
+                  MSDC Reg. No: A-31052
+                </p>
+                <p class="mt-3 text-sm text-charcoal/75 leading-relaxed">
+                  Specializes in dental implants, painless wisdom tooth extractions, and full-mouth rehabilitation.
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-charcoal/10">
+                <a href="https://wa.me/919876543210?text=Hi%20Aura%20Dental%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Rohan%20Kulkarni."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-2 bg-waGreen/20 hover:bg-waGreen text-tealDark hover:text-charcoal font-bold text-sm px-4 py-3 rounded-xl transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Book with Dr. Kulkarni</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Doctor 3 -->
+          <article class="bg-cream rounded-3xl overflow-hidden border border-tealPrimary/10 shadow-card hover:shadow-soft transition-all duration-200 flex flex-col">
+            <div class="aspect-[4/4] bg-sand overflow-hidden relative">
+              <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=80"
+                   alt="Dr. Snehal Patil — Orthodontist"
+                   class="w-full h-full object-cover object-top"
+                   onerror="this.onerror=null; this.src='https://placehold.co/600x600/E9F2F0/1E5B53?text=Dr.+Snehal+Patil';" />
+              <span class="absolute bottom-3 left-3 bg-white/95 backdrop-blur-sm text-tealPrimary text-xs font-bold px-3 py-1 rounded-full shadow-sm">
+                7+ Years Experience
+              </span>
+            </div>
+            <div class="p-6 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-heading text-xl font-bold text-charcoal">Dr. Snehal Patil</h3>
+                <p class="text-xs font-bold text-tealPrimary mt-1">BDS, MDS (Orthodontics &amp; Dentofacial Orthopedics)</p>
+                <p class="text-[11px] font-semibold text-charcoal/60 mt-1.5 flex items-center gap-1">
+                  <i data-lucide="badge-check" class="w-3.5 h-3.5 text-tealPrimary"></i>
+                  MSDC Reg. No: A-35610
+                </p>
+                <p class="mt-3 text-sm text-charcoal/75 leading-relaxed">
+                  Specializes in metal &amp; ceramic braces, clear aligners, and gentle pediatric smile care for children.
+                </p>
+              </div>
+              <div class="mt-5 pt-4 border-t border-charcoal/10">
+                <a href="https://wa.me/919876543210?text=Hi%20Aura%20Dental%20Care%2C%20I%20would%20like%20to%20book%20an%20appointment%20with%20Dr.%20Snehal%20Patil."
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full inline-flex items-center justify-center gap-2 bg-waGreen/20 hover:bg-waGreen text-tealDark hover:text-charcoal font-bold text-sm px-4 py-3 rounded-xl transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  <span>Book with Dr. Patil</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. WHATSAPP-ONLY APPOINTMENT REQUEST WIDGET ==================== -->
+    <section id="book-whatsapp" class="py-16 sm:py-24 bg-cream">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-soft border border-tealPrimary/15">
+          <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Left Form -->
+            <div class="lg:col-span-7">
+              <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-tealPrimary bg-sageLight px-3 py-1.5 rounded-full mb-3">
+                <i data-lucide="zap" class="w-3.5 h-3.5"></i> Instant WhatsApp Booking
+              </span>
+              <h2 class="font-heading text-2xl sm:text-3xl font-bold text-charcoal">Book Your Appointment on WhatsApp</h2>
+              <p class="mt-2 text-sm text-charcoal/70">
+                No online payment or login needed. Send your details directly to our reception on WhatsApp and get a prompt confirmation.
+              </p>
+
+              <form id="waBookingForm" class="mt-6 space-y-4">
+                <!-- Patient Name -->
+                <div>
+                  <label for="patientName" class="block text-sm font-semibold text-charcoal mb-1.5">Patient Name</label>
+                  <input type="text" id="patientName" placeholder="e.g., Amit Joshi" required
+                         class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-cream/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-tealPrimary/30 focus:border-tealPrimary text-sm" />
+                </div>
+
+                <!-- Treatment & Doctor -->
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="treatmentSelect" class="block text-sm font-semibold text-charcoal mb-1.5">Select Treatment</label>
+                    <select id="treatmentSelect"
+                            class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-cream/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-tealPrimary/30 focus:border-tealPrimary text-sm">
+                      <!-- Populated dynamically from the 12 services -->
+                    </select>
+                  </div>
+
+                  <div>
+                    <label for="doctorSelect" class="block text-sm font-semibold text-charcoal mb-1.5">Preferred Doctor</label>
+                    <select id="doctorSelect"
+                            class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-cream/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-tealPrimary/30 focus:border-tealPrimary text-sm">
+                      <option value="Any Available Doctor">Any Available Doctor</option>
+                      <option value="Dr. Priya Deshmukh (Root Canal / General)">Dr. Priya Deshmukh</option>
+                      <option value="Dr. Rohan Kulkarni (Implants / Surgery)">Dr. Rohan Kulkarni</option>
+                      <option value="Dr. Snehal Patil (Braces / Kids)">Dr. Snehal Patil</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Preferred Date & Time Slot -->
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="preferredDate" class="block text-sm font-semibold text-charcoal mb-1.5">Preferred Date</label>
+                    <input type="date" id="preferredDate"
+                           class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-cream/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-tealPrimary/30 focus:border-tealPrimary text-sm" />
+                  </div>
+
+                  <div>
+                    <label for="preferredSlot" class="block text-sm font-semibold text-charcoal mb-1.5">Preferred Time Slot</label>
+                    <select id="preferredSlot"
+                            class="w-full px-4 py-3 rounded-xl border border-charcoal/15 bg-cream/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-tealPrimary/30 focus:border-tealPrimary text-sm">
+                      <option value="Morning (10:00 AM – 1:00 PM)">Morning (10:00 AM – 1:00 PM)</option>
+                      <option value="Evening (4:00 PM – 8:30 PM)">Evening (4:00 PM – 8:30 PM)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="pt-2">
+                  <button type="submit"
+                          class="w-full inline-flex items-center justify-center gap-2.5 bg-waGreen hover:bg-waDark text-charcoal hover:text-white font-bold px-6 py-4 rounded-xl shadow-md shadow-waGreen/20 transition-all duration-200 hover:-translate-y-0.5 text-base">
+                    <i data-lucide="send" class="w-5 h-5"></i>
+                    <span>Send Appointment Request on WhatsApp</span>
+                  </button>
+                  <p id="bookingStatusMsg" class="hidden mt-3 text-xs text-center font-semibold text-tealPrimary bg-sageLight py-2.5 px-3 rounded-xl">
+                    Opening WhatsApp with your pre-filled appointment request...
+                  </p>
+                </div>
+              </form>
+            </div>
+
+            <!-- Right Live WhatsApp Preview Bubble -->
+            <div class="lg:col-span-5">
+              <div class="rounded-2xl overflow-hidden border border-charcoal/15 shadow-card">
+                <!-- Mock WhatsApp Top Bar -->
+                <div class="bg-[#075E54] text-white px-4 py-3 flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center font-heading font-bold text-sm">AD</div>
+                  <div class="flex-1 min-w-0">
+                    <p class="font-semibold text-sm leading-tight truncate">Aura Dental Care</p>
+                    <p class="text-[11px] text-white/80">Online • Reception Desk</p>
+                  </div>
+                  <span class="text-[10px] uppercase tracking-wider bg-white/15 px-2 py-0.5 rounded font-semibold">Live Preview</span>
+                </div>
+
+                <!-- Chat Area -->
+                <div class="wa-pattern p-5 min-h-[260px] flex flex-col justify-between">
+                  <div class="self-center bg-white/85 text-charcoal/70 text-[11px] font-medium px-3 py-1 rounded-lg shadow-sm mb-4">
+                    Message ready to send
+                  </div>
+
+                  <div class="self-end max-w-[94%] bg-waBubble text-charcoal rounded-2xl rounded-tr-sm px-4 py-3 shadow-sm border border-black/5">
+                    <pre id="waPreviewText" class="font-body text-xs sm:text-sm whitespace-pre-wrap leading-relaxed text-charcoal"></pre>
+                    <div class="flex items-center justify-end gap-1 mt-1.5 text-[10px] text-charcoal/55">
+                      <span id="waPreviewTime">10:30 AM</span>
+                      <svg class="w-3.5 h-3.5 text-sky-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M18 6 7 17l-5-5" />
+                        <path d="m22 10-7.5 7.5L13 16" />
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-2.5 text-xs text-center text-charcoal/60">
+                Zero online payment. Pay directly at the clinic after your visit.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. LOCATION, CLINIC HOURS & CONTACT ==================== -->
+    <section id="location" class="py-16 sm:py-24 bg-sand/70 border-t border-tealPrimary/10">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          <!-- Left: Address, Timings & Registration Info -->
+          <div class="lg:col-span-5 space-y-5 flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-tealPrimary bg-white px-3.5 py-1.5 rounded-full mb-3 shadow-sm">Visit Us</span>
+              <h2 class="font-heading text-3xl font-bold text-charcoal">Location &amp; Clinic Hours</h2>
+            </div>
+
+            <!-- Address Card -->
+            <div class="bg-white rounded-2xl p-6 border border-tealPrimary/10 shadow-card space-y-4">
+              <div class="flex items-start gap-3">
+                <div class="w-10 h-10 rounded-xl bg-sageLight text-tealPrimary flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="map-pin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-heading font-bold text-charcoal">Aura Dental Care</h3>
+                  <p class="text-sm text-charcoal/75 mt-1 leading-relaxed">
+                    Shop 12 &amp; 14, Ground Floor, Harmony Arcade,<br/>
+                    Opposite Central Park, Boisar / Mumbai,<br/>
+                    Maharashtra – 401501
+                  </p>
+                  <p class="text-xs font-semibold text-tealPrimary mt-2 flex items-center gap-1.5">
+                    <i data-lucide="car" class="w-4 h-4"></i>
+                    Dedicated 2-wheeler &amp; car parking right outside
+                  </p>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-charcoal/10 space-y-2 text-sm">
+                <div class="flex justify-between">
+                  <span class="font-medium text-charcoal/75">Monday – Saturday</span>
+                  <span class="font-semibold text-charcoal text-right">10:00 AM – 1:00 PM<br/>4:00 PM – 8:30 PM</span>
+                </div>
+                <div class="flex justify-between pt-1">
+                  <span class="font-medium text-charcoal/75">Sunday</span>
+                  <span class="font-semibold text-tealPrimary">By Prior Appointment Only</span>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-charcoal/10 text-xs text-charcoal/65 space-y-1">
+                <p><strong class="text-charcoal">Clinic Reg. No:</strong> MH/DEN/2026/XXXX (Maharashtra Clinical Establishments)</p>
+                <p><strong class="text-charcoal">Phone / WhatsApp:</strong> <a href="tel:+919876543210" class="text-tealPrimary font-semibold hover:underline">+91 98765 43210</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Embedded Google Maps Iframe -->
+          <div class="lg:col-span-7 flex flex-col">
+            <div class="bg-white rounded-3xl p-3 border border-tealPrimary/10 shadow-soft flex-1 flex flex-col min-h-[340px]">
+              <iframe
+                title="Aura Dental Care Location Map"
+                src="https://www.google.com/maps?q=Boisar,Maharashtra&output=embed"
+                class="w-full flex-1 rounded-2xl border-0 min-h-[290px]"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              <div class="pt-3 px-2 flex flex-wrap items-center justify-between gap-2 text-xs text-charcoal/70">
+                <span>Landmark: Opposite Central Park Gate 2</span>
+                <a href="https://maps.google.com/?q=Boisar,Maharashtra"
+                   target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1 font-bold text-tealPrimary hover:underline">
+                  <span>Open in Google Maps</span>
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-tealDark text-cream/90 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 border-b border-white/15">
+        <div>
+          <span class="font-heading font-bold text-xl text-white">Aura Dental Care</span>
+          <p class="text-sm text-sageLight/80 mt-1">Modern, Pain-Free Dental Care • Boisar / Mumbai, Maharashtra</p>
+        </div>
+        <div class="flex flex-wrap gap-5 text-sm text-sageLight/90">
+          <a href="#clinic-tour" class="hover:text-white transition-colors">Clinic Tour</a>
+          <a href="#rate-card" class="hover:text-white transition-colors">Rate Card (3 Languages)</a>
+          <a href="#doctors" class="hover:text-white transition-colors">Our Doctors</a>
+          <a href="#book-whatsapp" class="hover:text-white transition-colors">Book on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="pt-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-sageLight/75">
+        <p>© 2026 Aura Dental Care. All rights reserved. Reg. No: MH/DEN/2026/XXXX</p>
+        <p class="bg-white/10 px-3 py-1.5 rounded-lg text-sageLight">
+          Demo Preview — Customize clinic name, photos, doctors &amp; fees in minutes.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 8. STICKY MOBILE BOTTOM ACTION BAR ==================== -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-white/95 backdrop-blur-md border-t border-charcoal/10 px-3 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
+    <div class="grid grid-cols-3 gap-2">
+      <a href="tel:+919876543210"
+         class="flex flex-col items-center justify-center gap-1 py-2 rounded-xl bg-sand text-charcoal font-bold text-xs active:scale-95 transition-transform">
+        <i data-lucide="phone" class="w-4 h-4 text-tealPrimary"></i>
+        <span>Call Now</span>
+      </a>
+
+      <a href="#book-whatsapp"
+         class="flex flex-col items-center justify-center gap-1 py-2 rounded-xl bg-waGreen text-charcoal font-bold text-xs shadow-sm active:scale-95 transition-transform">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>WhatsApp Book</span>
+      </a>
+
+      <a href="https://maps.google.com/?q=Boisar,Maharashtra"
+         target="_blank" rel="noopener noreferrer"
+         class="flex flex-col items-center justify-center gap-1 py-2 rounded-xl bg-sand text-charcoal font-bold text-xs active:scale-95 transition-transform">
+        <i data-lucide="map-pin" class="w-4 h-4 text-tealPrimary"></i>
+        <span>Get Directions</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      const CLINIC_WHATSAPP = '919876543210';
+
+      // ---------- 1. Mobile Navigation Toggle ----------
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        mobileNavLinks.forEach(link => link.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+      }
+
+      // ---------- 2. Interactive Clinic Photo Carousel ----------
+      const carousel = document.getElementById('clinicCarousel');
+      const track = document.getElementById('carouselTrack');
+      const dotsContainer = document.getElementById('carouselDots');
+      const totalSlides = track ? track.children.length : 0;
+      let currentSlide = 0;
+      let autoPlayTimer = null;
+
+      function buildDots() {
+        if (!dotsContainer) return;
+        dotsContainer.innerHTML = '';
+        for (let i = 0; i < totalSlides; i++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-label', `Go to slide ${i + 1}`);
+          btn.className = `h-2.5 rounded-full transition-all duration-300 ${i === currentSlide ? 'w-8 bg-tealPrimary' : 'w-2.5 bg-tealPrimary/25 hover:bg-tealPrimary/50'}`;
+          btn.addEventListener('click', () => goToSlide(i));
+          dotsContainer.appendChild(btn);
+        }
+      }
+
+      function goToSlide(index) {
+        currentSlide = (index + totalSlides) % totalSlides;
+        if (track) {
+          track.style.transform = `translateX(-${currentSlide * 100}%)`;
+        }
+        buildDots();
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        autoPlayTimer = setInterval(() => goToSlide(currentSlide + 1), 4500);
+      }
+
+      function stopAutoPlay() {
+        if (autoPlayTimer) {
+          clearInterval(autoPlayTimer);
+          autoPlayTimer = null;
+        }
+      }
+
+      if (carousel && totalSlides > 0) {
+        buildDots();
+        startAutoPlay();
+
+        // Pause on hover
+        carousel.addEventListener('mouseenter', stopAutoPlay);
+        carousel.addEventListener('mouseleave', startAutoPlay);
+
+        // Prev / Next buttons (desktop & mobile)
+        ['carouselPrevDesktop', 'carouselPrevMobile'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.addEventListener('click', () => { goToSlide(currentSlide - 1); startAutoPlay(); });
+        });
+        ['carouselNextDesktop', 'carouselNextMobile'].forEach(id => {
+          const el = document.getElementById(id);
+          if (el) el.addEventListener('click', () => { goToSlide(currentSlide + 1); startAutoPlay(); });
+        });
+
+        // Keyboard support
+        carousel.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowLeft') { goToSlide(currentSlide - 1); startAutoPlay(); }
+          if (e.key === 'ArrowRight') { goToSlide(currentSlide + 1); startAutoPlay(); }
+        });
+
+        // Touch swipe support
+        let touchStartX = 0;
+        carousel.addEventListener('touchstart', (e) => {
+          touchStartX = e.changedTouches[0].screenX;
+          stopAutoPlay();
+        }, { passive: true });
+        carousel.addEventListener('touchend', (e) => {
+          const diff = touchStartX - e.changedTouches[0].screenX;
+          if (Math.abs(diff) > 40) {
+            goToSlide(diff > 0 ? currentSlide + 1 : currentSlide - 1);
+          }
+          startAutoPlay();
+        }, { passive: true });
+      }
+
+      // ---------- 3. 3-Language Treatment & Charges Directory (12 Services) ----------
+      const SERVICES = [
+        {
+          en: 'First Consultation & Oral Checkup',
+          mr: 'प्राथमिक तपासणी व सल्लामसलत',
+          hi: 'प्रारंभिक जांच और परामर्श',
+          category: 'Consultation & X-Ray',
+          fee: '₹300'
+        },
+        {
+          en: 'Digital RVG X-Ray',
+          mr: 'डिजिटल आरव्हीजी एक्स-रे (दातांचा एक्स-रे)',
+          hi: 'डिजिटल आरवीजी एक्स-रे (दांत का एक्स-रे)',
+          category: 'Consultation & X-Ray',
+          fee: '₹250'
+        },
+        {
+          en: 'Scaling & Polishing (Teeth Cleaning)',
+          mr: 'दात स्वच्छ करणे व पॉलिशिंग (स्केलिंग)',
+          hi: 'दांतों की सफाई और पॉलिशिंग (स्केलिंग)',
+          category: 'General & Preventive',
+          fee: '₹1,200'
+        },
+        {
+          en: 'Tooth-Colored Composite Filling',
+          mr: 'दातांच्या रंगाचे सिमेंट भरणे (फिलिंग)',
+          hi: 'दांत के रंग की फिलिंग (कम्पोजिट फिलिंग)',
+          category: 'General & Preventive',
+          fee: '₹1,000'
+        },
+        {
+          en: 'Simple Tooth Extraction',
+          mr: 'साधा दात काढणे',
+          hi: 'सामान्य दांत निकालना',
+          category: 'General & Preventive',
+          fee: '₹800'
+        },
+        {
+          en: 'Wisdom Tooth Surgery',
+          mr: 'अक्कलदाढ शस्त्रक्रिया (विझडम टूथ)',
+          hi: 'अक्ल दाढ़ की सर्जरी (विजडम टूथ)',
+          category: 'General & Preventive',
+          fee: '₹3,500'
+        },
+        {
+          en: 'Teeth Whitening (Bleaching)',
+          mr: 'दात पांढरे करणे (टीथ व्हाइटनिंग)',
+          hi: 'दांत चमकाना (टीथ व्हाइटनिंग)',
+          category: 'General & Preventive',
+          fee: '₹5,500'
+        },
+        {
+          en: 'Root Canal Treatment (RCT)',
+          mr: 'रूट कॅनाल उपचार (आरसीटी)',
+          hi: 'रूट कैनाल उपचार (आरसीटी)',
+          category: 'Root Canal & Crowns',
+          fee: '₹3,500'
+        },
+        {
+          en: 'Ceramic / PFM Dental Crown (Cap)',
+          mr: 'सिरॅमिक / पीएफएम कॅप (दाताची टोपी)',
+          hi: 'सिरेमिक / पीएफएम कैप (दांत की टोपी)',
+          category: 'Root Canal & Crowns',
+          fee: '₹3,500'
+        },
+        {
+          en: 'Zirconia Crown (Metal-Free Cap)',
+          mr: 'झिरकोनिया कॅप (मेटल-फ्री टोपी)',
+          hi: 'जिरकोनिया कैप (मेटल-फ्री टोपी)',
+          category: 'Root Canal & Crowns',
+          fee: '₹7,500'
+        },
+        {
+          en: 'Metal Braces (Orthodontic Treatment)',
+          mr: 'दातांना तार बसवणे (मेटल ब्रेसेस)',
+          hi: 'दांतों में तार लगवाना (मेटल ब्रेसेस)',
+          category: 'Braces & Implants',
+          fee: '₹25,000'
+        },
+        {
+          en: 'Dental Implant (Single Tooth)',
+          mr: 'डेंटल इम्प्लांट (कृत्रिम दात रोपण)',
+          hi: 'डेंटल इम्प्लांट (नकली दांत प्रत्यारोपण)',
+          category: 'Braces & Implants',
+          fee: '₹22,000'
+        }
+      ];
+
+      let activeLang = 'en';
+      let activeCategory = 'All';
+      let searchQuery = '';
+
+      const servicesList = document.getElementById('servicesList');
+      const servicesEmpty = document.getElementById('servicesEmpty');
+      const langTabs = document.querySelectorAll('.lang-tab');
+      const catPills = document.querySelectorAll('.cat-pill');
+      const searchInput = document.getElementById('serviceSearch');
+
+      function renderServices() {
+        if (!servicesList) return;
+        const q = searchQuery.trim().toLowerCase();
+
+        const filtered = SERVICES.filter(item => {
+          const matchesCat = activeCategory === 'All' || item.category === activeCategory;
+          const matchesQuery =
+            !q ||
+            item.en.toLowerCase().includes(q) ||
+            item.mr.toLowerCase().includes(q) ||
+            item.hi.toLowerCase().includes(q) ||
+            item.category.toLowerCase().includes(q);
+          return matchesCat && matchesQuery;
+        });
+
+        servicesList.innerHTML = '';
+
+        if (filtered.length === 0) {
+          servicesEmpty.classList.remove('hidden');
+          return;
+        }
+        servicesEmpty.classList.add('hidden');
+
+        filtered.forEach(item => {
+          let nameHtml = '';
+          if (activeLang === 'en') {
+            nameHtml = `<p class="font-heading font-bold text-charcoal text-sm sm:text-base">${item.en}</p>`;
+          } else if (activeLang === 'mr') {
+            nameHtml = `
+              <p class="font-devanagari font-bold text-charcoal text-sm sm:text-base">${item.mr}</p>
+              <p class="text-xs text-charcoal/55 mt-0.5">${item.en}</p>
+            `;
+          } else if (activeLang === 'hi') {
+            nameHtml = `
+              <p class="font-devanagari font-bold text-charcoal text-sm sm:text-base">${item.hi}</p>
+              <p class="text-xs text-charcoal/55 mt-0.5">${item.en}</p>
+            `;
+          } else {
+            // All 3 Languages (त्रैभाषिक)
+            nameHtml = `
+              <p class="font-heading font-bold text-charcoal text-sm sm:text-base">${item.en}</p>
+              <p class="font-devanagari text-xs sm:text-sm text-tealPrimary font-medium mt-1"><span class="text-[10px] uppercase font-bold bg-sageLight px-1.5 py-0.5 rounded mr-1.5">मराठी</span>${item.mr}</p>
+              <p class="font-devanagari text-xs sm:text-sm text-charcoal/80 mt-0.5"><span class="text-[10px] uppercase font-bold bg-sand px-1.5 py-0.5 rounded mr-1.5">हिंदी</span>${item.hi}</p>
+            `;
+          }
+
+          const waText = encodeURIComponent(
+            `Hi Aura Dental Care, I'd like to inquire about "${item.en}" (Standard Fee: ${item.fee}).`
+          );
+          const waLink = `https://wa.me/${CLINIC_WHATSAPP}?text=${waText}`;
+
+          const row = document.createElement('div');
+          row.className = 'grid grid-cols-1 md:grid-cols-12 gap-3 md:gap-4 px-5 sm:px-6 py-4 items-center hover:bg-cream/70 transition-colors';
+          row.innerHTML = `
+            <div class="md:col-span-5">${nameHtml}</div>
+            <div class="md:col-span-3">
+              <span class="inline-block text-xs font-medium text-charcoal/70 bg-sand px-2.5 py-1 rounded-full">${item.category}</span>
+            </div>
+            <div class="md:col-span-2 flex items-center justify-between md:justify-end">
+              <span class="md:hidden text-xs font-semibold text-charcoal/60">Standard Fee:</span>
+              <span class="font-heading font-extrabold text-tealPrimary text-base sm:text-lg">${item.fee}</span>
+            </div>
+            <div class="md:col-span-2 flex md:justify-end">
+              <a href="${waLink}" target="_blank" rel="noopener noreferrer"
+                 class="w-full md:w-auto inline-flex items-center justify-center gap-1.5 bg-waGreen/20 hover:bg-waGreen text-tealDark hover:text-charcoal font-bold text-xs px-3.5 py-2 rounded-xl transition-colors">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span>Inquire</span>
+              </a>
+            </div>
+          `;
+          servicesList.appendChild(row);
+        });
+
+        if (window.lucide) {
+          lucide.createIcons();
+        }
+      }
+
+      // Language tab switching
+      langTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          activeLang = tab.dataset.lang;
+          langTabs.forEach(t => {
+            t.classList.remove('bg-tealPrimary', 'text-white', 'shadow-sm');
+            t.classList.add('bg-sand', 'text-charcoal');
+          });
+          tab.classList.remove('bg-sand', 'text-charcoal');
+          tab.classList.add('bg-tealPrimary', 'text-white', 'shadow-sm');
+          renderServices();
+        });
+      });
+
+      // Category filter pills
+      catPills.forEach(pill => {
+        pill.addEventListener('click', () => {
+          activeCategory = pill.dataset.category;
+          catPills.forEach(p => {
+            p.classList.remove('bg-tealPrimary/10', 'text-tealPrimary', 'border-tealPrimary/25', 'font-semibold');
+            p.classList.add('bg-cream', 'text-charcoal/75', 'border-charcoal/10', 'font-medium');
+          });
+          pill.classList.remove('bg-cream', 'text-charcoal/75', 'border-charcoal/10', 'font-medium');
+          pill.classList.add('bg-tealPrimary/10', 'text-tealPrimary', 'border-tealPrimary/25', 'font-semibold');
+          renderServices();
+        });
+      });
+
+      // Live search
+      if (searchInput) {
+        searchInput.addEventListener('input', (e) => {
+          searchQuery = e.target.value;
+          renderServices();
+        });
+      }
+
+      // Initial render of services
+      renderServices();
+
+      // ---------- 4. WhatsApp-Only Appointment Widget ----------
+      const treatmentSelect = document.getElementById('treatmentSelect');
+      const doctorSelect = document.getElementById('doctorSelect');
+      const nameInput = document.getElementById('patientName');
+      const dateInput = document.getElementById('preferredDate');
+      const slotSelect = document.getElementById('preferredSlot');
+      const previewTextEl = document.getElementById('waPreviewText');
+      const previewTimeEl = document.getElementById('waPreviewTime');
+      const bookingForm = document.getElementById('waBookingForm');
+      const statusMsgEl = document.getElementById('bookingStatusMsg');
+
+      // Populate Treatment dropdown from the 12 services
+      if (treatmentSelect) {
+        SERVICES.forEach(s => {
+          const opt = document.createElement('option');
+          opt.value = `${s.en} (${s.fee})`;
+          opt.textContent = `${s.en} — ${s.fee}`;
+          treatmentSelect.appendChild(opt);
+        });
+      }
+
+      // Default preferred date to tomorrow
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        dateInput.value = tomorrow.toISOString().split('T')[0];
+      }
+
+      // Set current time in WhatsApp preview
+      try {
+        previewTimeEl.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+      } catch (e) {
+        previewTimeEl.textContent = '10:30 AM';
+      }
+
+      function buildBookingMessage() {
+        const name = nameInput.value.trim() || '[Your Name]';
+        const treatment = treatmentSelect.value;
+        const doctor = doctorSelect.value;
+        const dateVal = dateInput.value || 'Tomorrow';
+        const slot = slotSelect.value;
+
+        return (
+          `Hi Aura Dental Care, I'd like to request an appointment.\n\n` +
+          `• Patient Name: ${name}\n` +
+          `• Treatment: ${treatment}\n` +
+          `• Preferred Doctor: ${doctor}\n` +
+          `• Preferred Date: ${dateVal}\n` +
+          `• Time Slot: ${slot}\n\n` +
+          `Please confirm availability. Thank you!`
+        );
+      }
+
+      function updateWaPreview() {
+        if (previewTextEl) {
+          previewTextEl.textContent = buildBookingMessage();
+        }
+      }
+
+      [nameInput, treatmentSelect, doctorSelect, dateInput, slotSelect].forEach(el => {
+        if (el) {
+          el.addEventListener('input', updateWaPreview);
+          el.addEventListener('change', updateWaPreview);
+        }
+      });
+
+      updateWaPreview();
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const url = `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(buildBookingMessage())}`;
+          statusMsgEl.classList.remove('hidden');
+          setTimeout(() => statusMsgEl.classList.add('hidden'), 4000);
+          window.open(url, '_blank', 'noopener,noreferrer');
+        });
+      }
+    });
+  </script>
+</body>
+</html>

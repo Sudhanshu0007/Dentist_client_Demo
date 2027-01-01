@@ -1,0 +1,145 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 96px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: 'Inter', 'Noto Sans Devanagari', sans-serif;
+    background-color: #84bced;
+    color: #0b1f3a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-heading {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', sans-serif;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Soft frosted-ice chat preview wallpaper */
+.chat-pattern {
+  background-color: #f0f7ff;
+  background-image: radial-gradient(rgba(11, 31, 58, 0.08) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Hero carousel active indicator progress animation */
+@keyframes heroProgressFill {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-progress-bar {
+  transform-origin: left center;
+  animation-name: heroProgressFill;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+/* Scroll reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .hero-progress-bar {
+    animation: none;
+    transform: scaleX(1);
+  }
+}
+
+/* Hide scrollbar for horizontal pill strips & mobile review carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Clean printable rate card stylesheet */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #0b1f3a !important;
+  }
+
+  header,
+  footer,
+  .mobile-action-bar,
+  .print-hide,
+  section:not(#rate-card) {
+    display: none !important;
+  }
+
+  #rate-card {
+    display: block !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+  }
+
+  #rate-card .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  #rate-card .print-table {
+    display: block !important;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+  }
+
+  #rate-card .print-mobile-cards {
+    display: none !important;
+  }
+
+  #rate-card .print-hide-col {
+    display: none !important;
+  }
+
+  #rate-card .print-table-row {
+    grid-template-columns: 6fr 4fr 2fr !important;
+    break-inside: avoid;
+  }
+}
